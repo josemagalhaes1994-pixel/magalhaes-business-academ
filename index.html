@@ -1,5 +1,3 @@
-HTML
-
 <!DOCTYPE html>
 <html lang="pt">
 <head>
@@ -25,6 +23,8 @@ section{padding:35px 20px;max-width:900px;margin:auto}
 .price-panel{margin-top:18px;padding:18px;background:#f3f8f5;border-radius:9px}
 .price-panel[hidden]{display:none}
 .price-toggle{cursor:pointer;border:0;font-family:inherit;font-size:15px}
+.payment{background:#fff;border:1px solid #dce3eb;border-radius:9px;padding:16px;margin:14px 0;line-height:1.7}
+.payment h4{margin:0 0 8px;color:#183b61}
 ul{line-height:2}
 footer{background:#101d35;color:white;text-align:center;padding:25px}
 .small{font-size:13px;color:#687386}
@@ -62,7 +62,20 @@ footer{background:#101d35;color:white;text-align:center;padding:25px}
 <button class="btn price-toggle" type="button" aria-expanded="false" aria-controls="kit-price" onclick="const panel=document.getElementById('kit-price'); const open=panel.hidden; panel.hidden=!open; this.setAttribute('aria-expanded',String(open)); this.textContent=open?'Ocultar preço':'Ver preço do kit';">Ver preço do kit</button>
 <div class="price-panel" id="kit-price" hidden>
 <p class="price">15.000 Kz</p>
-<a class="btn" href="https://api.whatsapp.com/send?phone=244948675394&text=Ol%C3%A1%21%20Tenho%20interesse%20em%20adquirir%20o%20Kit%20Completo%20da%20Magalh%C3%A3es%20Business%20Academy%2C%20no%20valor%20de%2015.000%20Kz.%20Gostaria%20de%20receber%20as%20instru%C3%A7%C3%B5es%20de%20pagamento.">COMPRAR AGORA</a>
+<h3>Escolha a sua forma de pagamento</h3>
+<div class="payment">
+<h4>1. Transferência bancária</h4>
+<p><strong>Titular:</strong> José da Silva Magalhães<br>
+<strong>Referência bancária:</strong> 005200002811561010106<br>
+<strong>Número de conta:</strong> 2811561010001</p>
+</div>
+<div class="payment">
+<h4>2. Multicaixa Express</h4>
+<p><strong>Número:</strong> +244 948 675 394<br>
+<strong>Valor:</strong> 15.000 Kz</p>
+</div>
+<p>Depois de efectuar o pagamento, envie o comprovativo pelo WhatsApp para confirmação.</p>
+<a class="btn" href="https://api.whatsapp.com/send?phone=244948675394&text=Ol%C3%A1%21%20J%C3%A1%20efectuei%20o%20pagamento%20do%20Kit%20Completo%20da%20Magalh%C3%A3es%20Business%20Academy%20%2815.000%20Kz%29.%20Segue%20o%20meu%20comprovativo%20para%20confirma%C3%A7%C3%A3o.">ENVIAR COMPROVATIVO PELO WHATSAPP</a>
 </div>
 </div>
 </section>
@@ -70,11 +83,11 @@ footer{background:#101d35;color:white;text-align:center;padding:25px}
 <section>
 <h2>Como comprar?</h2>
 <div class="card">
-<p><strong>1.</strong> Clique no botão Comprar Agora.</p>
-<p><strong>2.</strong> Contacte-nos pelo WhatsApp.</p>
-<p><strong>3.</strong> Receba as instruções de pagamento.</p>
-<p><strong>4.</strong> Após confirmação, receba o seu produto digital.</p>
-<p>Meios de pagamento: Multicaixa Express e transferência bancária.</p>
+<p><strong>1.</strong> Clique em “Ver preço do kit”.</p>
+<p><strong>2.</strong> Escolha Multicaixa Express ou transferência bancária.</p>
+<p><strong>3.</strong> Efectue o pagamento de 15.000 Kz.</p>
+<p><strong>4.</strong> Envie o comprovativo pelo WhatsApp.</p>
+<p><strong>5.</strong> Após confirmação, receba o seu produto digital.</p>
 </div>
 </section>
 
