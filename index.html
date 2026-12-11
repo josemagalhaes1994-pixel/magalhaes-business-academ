@@ -22,6 +22,9 @@ section{padding:35px 20px;max-width:900px;margin:auto}
 .card{background:white;border-radius:12px;padding:25px;box-shadow:0 3px 14px #00000012;margin:15px 0}
 .card h3{color:#183b61}
 .price{font-size:29px;font-weight:bold;color:#187044}
+.price-panel{margin-top:18px;padding:18px;background:#f3f8f5;border-radius:9px}
+.price-panel[hidden]{display:none}
+.price-toggle{cursor:pointer;border:0;font-family:inherit;font-size:15px}
 ul{line-height:2}
 footer{background:#101d35;color:white;text-align:center;padding:25px}
 .small{font-size:13px;color:#687386}
@@ -56,8 +59,11 @@ footer{background:#101d35;color:white;text-align:center;padding:25px}
 <li>Materiais de apoio</li>
 <li>Acesso aos materiais após confirmação do pagamento</li>
 </ul>
+<button class="btn price-toggle" type="button" aria-expanded="false" aria-controls="kit-price" onclick="const panel=document.getElementById('kit-price'); const open=panel.hidden; panel.hidden=!open; this.setAttribute('aria-expanded',String(open)); this.textContent=open?'Ocultar preço':'Ver preço do kit';">Ver preço do kit</button>
+<div class="price-panel" id="kit-price" hidden>
 <p class="price">15.000 Kz</p>
 <a class="btn" href="https://wa.me/244948675394?text=Ola%2C%20quero%20comprar%20o%20Kit%20Completo%20da%20Magalhaes%20Business%20Academy%20por%2015.000%20Kz.">COMPRAR AGORA</a>
+</div>
 </div>
 </section>
 
